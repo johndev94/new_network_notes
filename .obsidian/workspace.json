@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "a3e0ea80f6ef2f57",
+    "type": "split",
+    "children": [
+      {
+        "id": "f4876e48bd3c3b4b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "16f965f8b52c5a7a",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "empty",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "3f0c21f638dfad10",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Networking_Notes/Main_Notes/Call Logs/Untitled 7.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 7"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1c618962e4cb6f14",
+    "type": "split",
+    "children": [
+      {
+        "id": "f0ade5bfc424dd17",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "71744a49fa72360e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5f6f2480171aa80e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "philip",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "220914aaf2483886",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 299.5
+  },
+  "right": {
+    "id": "3d665ab307e3069e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7bce330e45958ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9f41e24f39a2c6e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Untitled Diagram 1.svg",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "tools",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Untitled Diagram 1"
+            }
+          },
+          {
+            "id": "6edb72ec9ac917a8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Networking_Notes/networking_sync/Call Logs/Untitled 307.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled 307"
+            }
+          },
+          {
+            "id": "00e7f996400a2510",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0ccbbc69d5ae4781",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Networking_Notes/networking_sync/Call Logs/Call Log 14-07-2026 15-07.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Call Log 14-07-2026 15-07"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "3f0c21f638dfad10",
+  "lastOpenFiles": [
+    "Networking_Notes/Main_Notes/Call Logs/Untitled 6.md",
+    "Networking_Notes/Main_Notes/Call Logs/Untitled 7.md",
+    "Networking_Notes/AI Recursion/AI Recursive.md",
+    "Networking_Notes/AI Presentation/Presentation.md",
+    "Pasted image 20251113123006.png",
+    "Pasted image 20251112160844.png",
+    "Pasted image 20251112160510.png",
+    "Pasted image 20251112160456.png",
+    "Pasted image 20251111111627.png",
+    "Pasted image 20251103155744.png",
+    "Pasted image 20251028092203.png",
+    "plugins/templater/user_functions/get_firmware.js",
+    "plugins/templater/user_functions",
+    "plugins/templater",
+    "plugins",
+    "Untitled.md",
+    "Untitled.canvas",
+    "Untitled 2.canvas",
+    "Untitled 1.canvas",
+    "TS567080.md",
+    "Pasted image 20260929172752.png",
+    "Pasted image 20260929172742.png",
+    "Pasted image 20260929172652.png",
+    "Networking_Notes/V2962_20251014_Leinster-Comms-Room_4326.cfg",
+    "Networking_Notes/Main_Notes/Wireless/Wireless.md",
+    "Networking_Notes/Main_Notes/Wireless/Tips for setting up Mesh network.md",
+    "Networking_Notes/Main_Notes/Wireless/Roaming.md",
+    "Networking_Notes/Main_Notes/Wireless/PMK  Caching.md",
+    "Networking_Notes/Main_Notes/Wireless/Fast Transition Roaming 802.11r.md",
+    "Networking_Notes/Main_Notes/Wireless/Build a Mesh Network by using Wired connection.md",
+    "Networking_Notes/Main_Notes/VPN/VPN.md",
+    "Networking_Notes/Main_Notes/VPN/OpenVPN Dial-In.md",
+    "Networking_Notes/Main_Notes/VPN/IPSec LAN-to-LAN Tutorial.md",
+    "Networking_Notes/Main_Notes/VPN/FTP, PPTP and IPsec VPN PassThrough on DrayTek Routers.md",
+    "Networking_Notes/Main_Notes/VPN/DrayTek LAN-to-LAN IPsec VPN Configuration Guide.md",
+    "Networking_Notes/Main_Notes/Tickets/DD291129.md",
+    "Networking_Notes/Main_Notes/Templates/Firmware Lookup.md",
+    "Networking_Notes/Main_Notes/Templates/code.md",
+    "Networking_Notes/Main_Notes/Templates/Calls.md",
+    "Networking_Notes/Main_Notes/Switch/VLAN in Switch via Central Management.md",
+    "Networking_Notes/Main_Notes/Switch/Switch.md",
+    "Networking_Notes/Main_Notes/Security/Security.md",
+    "Networking_Notes/Main_Notes/Security/Best Security Practices.md",
+    "Networking_Notes/Main_Notes/Old Call logs/Untitled.md",
+    "Networking_Notes/Main_Notes/Wireless",
+    "Networking_Notes/Main_Notes/VPN",
+    "Networking_Notes/Main_Notes/Tickets",
+    "Networking_Notes/Main_Notes/Templates",
+    "Networking_Notes/Main_Notes/Switch",
+    "Networking_Notes/Notes/Untitled.canvas",
+    "Networking_Notes/Notes/Untitled 2.canvas",
+    "Networking_Notes/Notes/Untitled 1.canvas",
+    "Untitled 3.canvas"
+  ]
+}
