@@ -4,37 +4,147 @@
     "type": "split",
     "children": [
       {
+        "id": "42b507c169f1a824",
+        "type": "tabs",
+        "dimension": 87.31769181991123,
+        "children": [
+          {
+            "id": "ab7e2cd667310d3f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "d2b47d67c22d9447",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "60f870ee0ea48f4b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/AP SSID.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AP SSID"
+            }
+          },
+          {
+            "id": "d1d52adcb04db408",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/AP Profile only allows 4 SSIDs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AP Profile only allows 4 SSIDs"
+            }
+          },
+          {
+            "id": "4e0847431aa56d40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/Untitled 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "02b31f7d367511ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/Untitled 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "08233367cbd35587",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report/Untitled 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "5acb1ae17e91dead",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bug Report Drafts/[1062C-962C][5.1.1][UK][John] Cross-SSID Client Communication Fails on VigorAP Firmware 5.1.1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "[1062C-962C][5.1.1][UK][John] Cross-SSID Client Communication Fails on VigorAP Firmware 5.1.1"
+            }
+          }
+        ],
+        "currentTab": 7
+      },
+      {
         "id": "f4876e48bd3c3b4b",
         "type": "tabs",
+        "dimension": 12.682308180088775,
         "children": [
           {
             "id": "16f965f8b52c5a7a",
             "type": "leaf",
             "pinned": true,
             "state": {
-              "type": "empty",
-              "state": {},
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "3f0c21f638dfad10",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "Networking_Notes/Main_Notes/Call Logs/Untitled 7.md",
+                "file": "Main_Notes/TODO List.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "Untitled 7"
+              "title": "TODO List"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -109,7 +219,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled Diagram 1.svg",
+                "file": "Home.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -119,7 +229,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Untitled Diagram 1"
+              "title": "Backlinks for Home"
             }
           },
           {
@@ -128,12 +238,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Networking_Notes/networking_sync/Call Logs/Untitled 307.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Untitled 307"
+              "title": "Outgoing links from Home"
             }
           },
           {
@@ -157,13 +267,27 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Networking_Notes/networking_sync/Call Logs/Call Log 14-07-2026 15-07.md",
+                "file": "Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Call Log 14-07-2026 15-07"
+              "title": "Outline of Home"
+            }
+          },
+          {
+            "id": "e87debbb12f1f3a8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
             }
           }
         ],
@@ -186,60 +310,53 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "3f0c21f638dfad10",
+  "active": "5acb1ae17e91dead",
   "lastOpenFiles": [
-    "Networking_Notes/Main_Notes/Call Logs/Untitled 6.md",
-    "Networking_Notes/Main_Notes/Call Logs/Untitled 7.md",
-    "Networking_Notes/AI Recursion/AI Recursive.md",
-    "Networking_Notes/AI Presentation/Presentation.md",
-    "Pasted image 20251113123006.png",
-    "Pasted image 20251112160844.png",
-    "Pasted image 20251112160510.png",
-    "Pasted image 20251112160456.png",
-    "Pasted image 20251111111627.png",
-    "Pasted image 20251103155744.png",
-    "Pasted image 20251028092203.png",
-    "plugins/templater/user_functions/get_firmware.js",
-    "plugins/templater/user_functions",
-    "plugins/templater",
-    "plugins",
-    "Untitled.md",
-    "Untitled.canvas",
-    "Untitled 2.canvas",
-    "Untitled 1.canvas",
-    "TS567080.md",
-    "Pasted image 20260929172752.png",
-    "Pasted image 20260929172742.png",
-    "Pasted image 20260929172652.png",
-    "Networking_Notes/V2962_20251014_Leinster-Comms-Room_4326.cfg",
-    "Networking_Notes/Main_Notes/Wireless/Wireless.md",
-    "Networking_Notes/Main_Notes/Wireless/Tips for setting up Mesh network.md",
-    "Networking_Notes/Main_Notes/Wireless/Roaming.md",
-    "Networking_Notes/Main_Notes/Wireless/PMK  Caching.md",
-    "Networking_Notes/Main_Notes/Wireless/Fast Transition Roaming 802.11r.md",
-    "Networking_Notes/Main_Notes/Wireless/Build a Mesh Network by using Wired connection.md",
-    "Networking_Notes/Main_Notes/VPN/VPN.md",
-    "Networking_Notes/Main_Notes/VPN/OpenVPN Dial-In.md",
-    "Networking_Notes/Main_Notes/VPN/IPSec LAN-to-LAN Tutorial.md",
-    "Networking_Notes/Main_Notes/VPN/FTP, PPTP and IPsec VPN PassThrough on DrayTek Routers.md",
-    "Networking_Notes/Main_Notes/VPN/DrayTek LAN-to-LAN IPsec VPN Configuration Guide.md",
-    "Networking_Notes/Main_Notes/Tickets/DD291129.md",
-    "Networking_Notes/Main_Notes/Templates/Firmware Lookup.md",
-    "Networking_Notes/Main_Notes/Templates/code.md",
-    "Networking_Notes/Main_Notes/Templates/Calls.md",
-    "Networking_Notes/Main_Notes/Switch/VLAN in Switch via Central Management.md",
-    "Networking_Notes/Main_Notes/Switch/Switch.md",
-    "Networking_Notes/Main_Notes/Security/Security.md",
-    "Networking_Notes/Main_Notes/Security/Best Security Practices.md",
-    "Networking_Notes/Main_Notes/Old Call logs/Untitled.md",
-    "Networking_Notes/Main_Notes/Wireless",
-    "Networking_Notes/Main_Notes/VPN",
-    "Networking_Notes/Main_Notes/Tickets",
-    "Networking_Notes/Main_Notes/Templates",
-    "Networking_Notes/Main_Notes/Switch",
-    "Networking_Notes/Notes/Untitled.canvas",
-    "Networking_Notes/Notes/Untitled 2.canvas",
-    "Networking_Notes/Notes/Untitled 1.canvas",
-    "Untitled 3.canvas"
+    "Bug Report/Untitled 1.md",
+    "Bug Report Drafts/[1062C-962C][5.1.1][UK][John] Cross-SSID Client Communication Fails on VigorAP Firmware 5.1.1.md",
+    "Archive/Bug Report Originals/Untitled 1 - 2026-10-01T15-40-06-054Z.md",
+    "Bug Report Drafts/[1062C-962C][VigorAP firmware 5.1.1][UK][John] Cross-SSID Client Communication Fails on the Same LAN After VigorAP Firmware 5.1.1 Upgrade.md",
+    "Archive/Bug Report Originals/Untitled 1 - 2026-10-01T15-39-28-896Z.md",
+    "Bug Report Drafts/[1062C-962C][5.1.1][UK][John] Cross-SSID Client Communication Fails on the Same LAN with Firmware 5.1.1.md",
+    "Archive/Bug Report Originals/Untitled 1 - 2026-10-01T15-38-51-509Z.md",
+    "Bug Report/Untitled.md",
+    "Bug Report Drafts/[1062C-962C][5.1.1][UK][John] Clients on Different SSIDs in the Same LAN Cannot Communicate.md",
+    "Bug Report Drafts/Cross-SSID Client Communication Fails on the Same LAN in Firmware 5.1.1.md",
+    "Bug Report/AP SSID.md",
+    "Bug Report Drafts/Clients on Different SSIDs in the Same LAN Cannot Communicate.md",
+    "Archive/Bug Report Originals/AP SSID - 2026-10-01T15-20-38-962Z.md",
+    "Archive/Bug Report Originals/Untitled 1 - 2026-10-01T15-17-52-642Z.md",
+    "Bug Report/AP Profile only allows 4 SSIDs.md",
+    "Bug Report/Sim Card Light.md",
+    "Bug Report Drafts/[1062C-962C][5.1.1][UK][John] Wireless Clients on Different SSIDs Cannot Communicate on the Same LAN.md",
+    "Bug Report Drafts/Wireless Clients on Different SSIDs Cannot Communicate on the Same LAN.md",
+    "Archive/Bug Report Drafts Prior Versions/[1062C-962C][5.1.1][UK][John] Wireless Clients on Different SSIDs Cannot Communicate on the Same LAN.md",
+    "Archive/Bug Report Originals/Untitled 1 - 2026-10-01T15-09-32-541Z.md",
+    "Bug Report/TR069 password.md",
+    "Bug Report Drafts/[Vigor 2927AX][4.5.2.1][UK][John] AP-Switch Password Is Not Saved in TR-069 Settings.md",
+    "Archive/Bug Report Originals/TR069 password - 2026-10-01T15-05-07-981Z.md",
+    "Bug Report Drafts/[905-805][1.9.3][UK][John][354097] AP Profile Allows Only Four SSIDs per Wireless Band.md",
+    "Archive/Bug Report Originals/AP Profile only allows 4 SSIDs - 2026-10-01T15-04-24-847Z.md",
+    "Bug Report Drafts/[1062C-962C][5.1.1][UK][John] Cross-SSID Client Communication Fails on the Same LAN.md",
+    "Archive/Bug Report Drafts Prior Versions",
+    "Bug Report Drafts",
+    "Archive/Bug Report Originals",
+    "scripts/tests/bug-report.test.js",
+    "scripts/tests",
+    "scripts/bug-report-settings.json",
+    "scripts/format-bug-report.js",
+    "Solutions",
+    "Daily Notes",
+    "Dashboards/Response Library.base",
+    "Attachments/Screenshot 2025-07-29 095044.png",
+    "Attachments/Screenshot 2025-05-15 163603.png",
+    "Attachments/Screenshot 2025-05-15 163525.png",
+    "Attachments/Screenshot 2025-05-15 163450.png",
+    "Attachments/Screenshot 2025-05-15 163350.png",
+    "Attachments/Screenshot 2025-05-15 163221.png",
+    "Attachments/Screenshot 2025-05-15 163122.png",
+    "Attachments/Screenshot 2025-05-15 163059.png",
+    "Attachments/Pasted image 20251016091904.png",
+    "Attachments/Pasted image 20251015165844.png"
   ]
 }
