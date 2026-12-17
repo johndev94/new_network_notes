@@ -2,10 +2,6 @@
 note_type: response
 topic: "General troubleshooting"
 ---
-
-Hi John,  
-   
-I managed to get this working, setup below:  
    
 Router 1 with internet:  
 LAN1 192.168.10.0 DHCP enabled  

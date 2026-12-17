@@ -13,3 +13,4 @@ Alternatively, fill in the Returns Request Form [(Click here to Download form)](
 For further information, please view our [returns policy](https://www.cmsdistribution.com/terms-conditions#returns "https://www.cmsdistribution.com/terms-conditions#returns")
 
 Please note: The RMA must be returned within 14 days from the date of issue of the RMA number.
+![[Pasted image 20261202170431.png]]

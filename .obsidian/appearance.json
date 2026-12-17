@@ -4,5 +4,6 @@
   "enabledCssSnippets": [
     "clear-headings"
   ],
-  "accentColor": "#9b8ae0"
+  "accentColor": "#9b8ae0",
+  "showRibbon": true
 }
