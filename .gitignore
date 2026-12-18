@@ -1,0 +1,18 @@
+# The vault root is local. Only the shared Notes tree is eligible for Git.
+/*
+!/.gitignore
+!/Notes/
+/Notes/**/.*
+/Notes/**/Thumbs.db
+/Notes/**/desktop.ini
+/Notes/**/~$*
+/Notes/**/*.tmp
+
+# Local-only notes and vault data, including folders inside Notes.
+/Call Logs/
+/Notes/**/Call Logs/
+/Notes/**/Private/
+/Notes/**/Bug Report Drafts/
+/Notes/**/plugins/
+/Notes/**/cache/
+/Notes/**/caches/
