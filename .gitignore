@@ -1,18 +1,70 @@
-# The vault root is local. Only the shared Notes tree is eligible for Git.
+# Share curated notes, templates and section indexes only.
 /*
 !/.gitignore
-!/Notes/
-/Notes/**/.*
-/Notes/**/Thumbs.db
-/Notes/**/desktop.ini
-/Notes/**/~$*
-/Notes/**/*.tmp
-
-# Local-only notes and vault data, including folders inside Notes.
-/Call Logs/
-/Notes/**/Call Logs/
-/Notes/**/Private/
-/Notes/**/Bug Report Drafts/
-/Notes/**/plugins/
-/Notes/**/cache/
-/Notes/**/caches/
+!/John/
+/John/*
+!/John/Start here - John.md
+!/John/Notes/
+!/John/Templates/
+!/John/Tools/
+!/John/Call Logs/
+!/John/Bug Report/
+/John/Call Logs/*
+/John/Bug Report/*
+!/John/Call Logs/John - Call Logs.md
+!/John/Bug Report/John - Bug Reports.md
+/John/Tools/*
+!/John/Tools/John - Tools.md
+/John/Templates/*
+!/John/Templates/John - Call Note.md
+!/John/Templates/Calls.md
+!/John/Templates/John - Reference Note.md
+!/John/Templates/John - Bug Report.md
+!/Sami/
+/Sami/*
+!/Sami/Start here - Sami.md
+!/Sami/Notes/
+!/Sami/Templates/
+!/Sami/Tools/
+!/Sami/Call Logs/
+!/Sami/Bug Report/
+/Sami/Call Logs/*
+/Sami/Bug Report/*
+!/Sami/Call Logs/Sami - Call Logs.md
+!/Sami/Bug Report/Sami - Bug Reports.md
+/Sami/Tools/*
+!/Sami/Tools/Sami - Tools.md
+/Sami/Templates/*
+!/Sami/Templates/Sami - Call Note.md
+!/Sami/Templates/Sami - Reference Note.md
+!/Sami/Templates/Sami - Bug Report.md
+!/Sean/
+/Sean/*
+!/Sean/Start here - Sean.md
+!/Sean/Notes/
+!/Sean/Templates/
+!/Sean/Tools/
+!/Sean/Call Logs/
+!/Sean/Bug Report/
+/Sean/Call Logs/*
+/Sean/Bug Report/*
+!/Sean/Call Logs/Sean - Call Logs.md
+!/Sean/Bug Report/Sean - Bug Reports.md
+/Sean/Tools/*
+!/Sean/Tools/Sean - Tools.md
+/Sean/Templates/*
+!/Sean/Templates/Sean - Call Note.md
+!/Sean/Templates/Sean - Reference Note.md
+!/Sean/Templates/Sean - Bug Report.md
+!/John/Shared Notes.md
+/**/.*
+!/.gitignore
+/**/Private/
+/**/Attachments/
+/**/cache/
+/**/caches/
+/**/plugins/
+/**/Thumbs.db
+/**/desktop.ini
+/**/~$*
+/**/*.tmp
