@@ -2,6 +2,7 @@ $ErrorActionPreference = 'Stop'
 $vault = Split-Path -Parent $PSScriptRoot
 $settings = Join-Path $vault '.obsidian'
 $people = 'John', 'Sami', 'Sean'
+Write-Output "Setting up Obsidian vault: $vault"
 $rules = foreach ($person in $people) {
     [pscustomobject]@{ folder = "$person/Notes"; template = "$person/Templates/$person - Reference Note.md" }
     [pscustomobject]@{ folder = "$person/Call Logs"; template = 'John/Templates/Calls.md' }
@@ -34,14 +35,6 @@ $theme = Join-Path $settings 'themes/Dark Moss'
 $snippets = Join-Path $settings 'snippets'
 New-Item -ItemType Directory -Path $templater, $theme, $snippets -Force | Out-Null
 
-$version = '2.16.2'
-foreach ($asset in 'manifest.json', 'main.js', 'styles.css') {
-    $path = Join-Path $templater $asset
-    if (!(Test-Path -LiteralPath $path -PathType Leaf)) {
-        Invoke-WebRequest -UseBasicParsing -Uri "https://github.com/SilentVoid13/Templater/releases/download/$version/$asset" -OutFile "$path.download"
-        Move-Item -LiteralPath "$path.download" -Destination $path
-    }
-}
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Dark-Moss/theme.css'), (Join-Path $PSScriptRoot 'Dark-Moss/manifest.json') -Destination $theme
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'clear-headings.css') -Destination $snippets
 
@@ -54,11 +47,27 @@ $enabledSnippets = @($appearance.enabledCssSnippets | Where-Object { $_ -and $_ 
 $appearance | Add-Member -NotePropertyName enabledCssSnippets -NotePropertyValue $enabledSnippets -Force
 Write-Settings $appearancePath $appearance
 
+Write-Output 'Applied Dark Moss, heading colors, and the purple accent.'
+
+$version = '2.27.0'
+foreach ($asset in 'manifest.json', 'main.js', 'styles.css') {
+    $path = Join-Path $templater $asset
+    if (!(Test-Path -LiteralPath $path -PathType Leaf)) {
+        Write-Output "Downloading Templater $version $asset..."
+        Invoke-WebRequest -UseBasicParsing -Uri "https://github.com/SilentVoid13/Templater/releases/download/$version/$asset" -OutFile "$path.download"
+        Move-Item -LiteralPath "$path.download" -Destination $path
+    }
+}
+$manifest = Read-Settings (Join-Path $templater 'manifest.json')
+$installedVersion = [version]$manifest.version
 $configPath = Join-Path $templater 'data.json'
 $config = Read-Settings $configPath
 $otherRules = @($config.folder_templates | Where-Object { $_ -and $_.folder -notin $rules.folder })
 $config | Add-Member -NotePropertyName templates_folder -NotePropertyValue 'John/Templates' -Force
-$config | Add-Member -NotePropertyName trigger_on_file_creation -NotePropertyValue $true -Force
+$config | Add-Member -NotePropertyName trigger_on_file_creation_mode -NotePropertyValue 'folder' -Force
+if ($installedVersion -le [version]'2.16.2') {
+    $config | Add-Member -NotePropertyName trigger_on_file_creation -NotePropertyValue $true -Force
+}
 $config | Add-Member -NotePropertyName enable_folder_templates -NotePropertyValue $true -Force
 $config | Add-Member -NotePropertyName enable_file_templates -NotePropertyValue $false -Force
 $config | Add-Member -NotePropertyName folder_templates -NotePropertyValue @($rules + $otherRules) -Force
@@ -71,4 +80,6 @@ if (Test-Path -LiteralPath $pluginListPath) {
 }
 $plugins = @($plugins | Where-Object { $_ -and $_ -notin ('auto-template-trigger', 'templater-obsidian') }) + 'templater-obsidian'
 Write-Settings $pluginListPath $plugins
-Write-Output 'Done. Reopen this vault in Obsidian. If Restricted mode is on, review and enable Templater in Community plugins.'
+Write-Output "Configured $($rules.Count) folder rules for Templater $installedVersion."
+Write-Output 'Reopen this exact vault. In Settings > Community plugins, check that Templater is enabled.'
+Write-Output 'In Settings > Templater > File creation, enable Trigger Templater on new file creation on this device. Review its prompt and verify Folder templates is selected.'
