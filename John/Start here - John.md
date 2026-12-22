@@ -82,6 +82,7 @@
 - [[John/Notes/TFTP AP|TFTP AP]]
 - [[John/Notes/TFTP Switch|TFTP Switch]]
 - [[John/Notes/Useful Network Commands for Network Engineers|Useful Network Commands for Network Engineers]]
+- [[John/Notes/Using Static IP with username and password|Static IP over PPPoE]]
 - [[John/Notes/Validation code disable|Validation code disable]]
 - [[John/Notes/VigorCare - Advance replacement|VigorCare - Advance replacement]]
 - [[John/Notes/Voip bad connection|Voip bad connection]]
